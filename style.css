@@ -1,0 +1,53 @@
+:root {
+  --fond: #140b07;
+  --carte: rgba(255, 255, 255, 0.06);
+  --bord: rgba(255, 255, 255, 0.10);
+  --texte: #f5efe9;
+  --doux: #b9aca3;
+  --accent: #ff7a1f;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  color: var(--texte);
+  background: radial-gradient(1200px 600px at 10% -10%, #5a2a0f 0%, transparent 60%),
+              radial-gradient(900px 500px at 110% 10%, #3d0f14 0%, transparent 55%),
+              var(--fond);
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+.page { max-width: 760px; margin: 0 auto; padding: 48px 22px 64px; }
+header { display: flex; align-items: center; gap: 16px; margin-bottom: 28px; }
+.logo {
+  width: 56px; height: 56px; border-radius: 16px; flex: none;
+  background: linear-gradient(145deg, #ff9a4a, #e85d0c);
+  display: grid; place-items: center; font-weight: 800; font-size: 26px; color: #fff;
+  box-shadow: 0 8px 24px rgba(255, 122, 31, 0.35);
+}
+header .nom { font-size: 22px; font-weight: 700; letter-spacing: -0.01em; }
+header .sous { color: var(--doux); font-size: 15px; }
+nav { margin-left: auto; display: flex; gap: 14px; font-size: 15px; }
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 8px 0 6px; }
+h2 { font-size: 21px; margin: 0 0 10px; letter-spacing: -0.01em; }
+.maj { color: var(--doux); font-size: 15px; margin-bottom: 28px; }
+.carte {
+  background: var(--carte); border: 1px solid var(--bord); border-radius: 22px;
+  padding: 22px 24px; margin: 0 0 16px;
+}
+.resume { border-color: rgba(255, 122, 31, 0.55); background: rgba(255, 122, 31, 0.10); }
+p { margin: 0 0 10px; }
+p:last-child, ul:last-child { margin-bottom: 0; }
+ul { margin: 0 0 10px; padding-left: 20px; }
+li { margin: 4px 0; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+strong { color: #fff; }
+.doux { color: var(--doux); }
+footer { color: var(--doux); font-size: 14px; margin-top: 32px; text-align: center; }
+@media (max-width: 560px) {
+  h1 { font-size: 28px; }
+  header { flex-wrap: wrap; }
+  nav { margin-left: 0; width: 100%; }
+}
